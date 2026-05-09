@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>هيلموند للفرشات الطبية - أجود أنواع الفرشات والمنتجات المنزلية في الأردن</title>
+    <meta name="description" content="هيلموند للفرشات الطبية في الأردن - الوجهة الأولى لأجود أنواع الفرشات الطبية، الفندقية، لبادات (توبر)، ومخدات ميموري فوم لنوم صحي ومريح. تخلص من آلام الظهر معنا.">
+    <meta name="keywords" content="فرشات طبية, فرشات فندقية, ميموري فوم, لباد فرشة, توبر, مخدات طبية, الأردن, عمان, فرشات سرير, راحة, نوم صحي, هيلموند, Helmond, فرشات سوست, مراتب طبية, علاج آلام الظهر, نوابض جيبية, بوكس سرير, تفصيل فرشات, جودة فندقية, تجهيز فنادق, مخدات ريش, واقي فرشة, مستلزمات نوم, أفضل فرشة في الأردن, أسعار الفرشات">
+    <meta name="author" content="Click Tout - هيلموند">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="هيلموند للفرشات الطبية والفندقية">
+    <meta property="og:description" content="نصنع راحتك بعناية فائقة لضمان نوم صحي ومريح يليق بفخامة منزلك.">
+    <meta property="og:type" content="website">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* ألوان الهوية البصرية الصافية (فاتحة وراقية) */
+            --brand-red: #7E1518; 
+            --brand-red-light: #A32025; 
+            --brand-navy: #1A2735; 
+            
+            /* ألوان الخلفيات - رواق وفخامة */
+            --bg-white: #FFFFFF;
+            --bg-offwhite: #F8F9FA;
+            --bg-gray: #F3F4F6;
+            
+            /* ألوان النصوص */
+            --text-main: #1A2735; 
+            --text-muted: #4B5563; 
+            
+            /* ألوان ثانوية */
+            --border-light: #E5E7EB;
+            --shadow-color: rgba(26, 39, 53, 0.08);
+        }
+        
+        body {
+            font-family: 'Tajawal', 'Cairo', sans-serif;
+            color: var(--text-muted);
+            background-color: var(--bg-white);
+            scroll-behavior: smooth;
+            cursor: none;
+            overflow-x: hidden;
+            line-height: 1.8;
+        }
+        
+        /* مؤشر الماوس المخصص باللون العنابي */
+        .cursor-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--brand-red);
+            border-radius: 50%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s;
+        }
+        
+        .cursor-outline {
+            width: 40px;
+            height: 40px;
+            border: 2px solid var(--brand-red);
+            border-radius: 50%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 9998;
+            transition: all 0.2s ease-out;
+        }
+        
+        .cursor-dot.hidden, .cursor-outline.hidden { opacity: 0; }
+        .cursor-dot.click { transform: scale(1.5); }
+        .cursor-outline.click { transform: scale(1.2); border-color: var(--brand-navy); }
+        .cursor-outline.hover { transform: scale(1.5); background-color: rgba(126, 21, 24, 0.05); }
+        
+        .elegant-font {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            font-weight: 700;
+        }
+        
+        /* Navigation */
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.95);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .sticky-nav.scrolled { padding: 10px 0; }
+
+        .nav-link {
+            color: var(--text-main);
+            font-weight: 600;
+            position: relative;
+            padding-bottom: 5px;
+            font-size: 1.05rem;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--brand-red);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after { width: 100%; }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--bg-offwhite) 0%, var(--bg-white) 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 140px 0 120px;
+        }
+        
+        .hero-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(126, 21, 24, 0.03) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(26, 39, 53, 0.03) 0%, transparent 40%);
+            z-index: 0;
+        }
+        
+        /* Social Buttons */
+        .social-float {
+            position: fixed;
+            left: 30px;
+            bottom: 30px;
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .social-float a {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: var(--bg-white);
+            color: var(--brand-navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 20px var(--shadow-color);
+            border: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+        
+        .social-float a.whatsapp-icon { background: #25D366; color: white; border: none; }
+        
+        .social-float a:hover {
+            background: var(--brand-red);
+            color: var(--bg-white);
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(126, 21, 24, 0.2);
+            border-color: var(--brand-red);
+        }
+        .social-float a.whatsapp-icon:hover { background: #1DA851; }
+        
+        /* Product Details Cards */
+        .product-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 3rem 2.5rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 15px var(--shadow-color);
+        }
+        
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: var(--brand-red);
+            transition: all 0.4s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(126, 21, 24, 0.2);
+            box-shadow: 0 20px 40px var(--shadow-color);
+        }
+        
+        .product-card:hover::before { height: 100%; }
+
+        .product-card-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--bg-offwhite);
+            color: var(--brand-red);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            margin-bottom: 1.8rem;
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-light);
+        }
+
+        .product-card:hover .product-card-icon {
+            background: var(--brand-red);
+            color: white;
+            border-color: var(--brand-red);
+            transform: scale(1.1) rotate(-5deg);
+        }
+
+        /* Animated CTA Button */
+        .cta-button {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(126, 21, 24, 0.2);
+            background: linear-gradient(135deg, var(--brand-red), var(--brand-red-light));
+            color: white;
+            border: none;
+            font-weight: 700;
+        }
+        
+        .cta-button:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: all 0.5s ease;
+        }
+        
+        .cta-button:hover:after { left: 100%; }
+        .cta-button:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(126, 21, 24, 0.3); }
+        
+        /* Service Cards */
+        .service-card {
+            transition: all 0.4s ease;
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 15px var(--shadow-color);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px var(--shadow-color);
+            border-color: rgba(126, 21, 24, 0.2);
+        }
+        
+        .service-icon {
+            background: var(--bg-offwhite);
+            color: var(--brand-red);
+            transition: all 0.4s ease;
+            border-radius: 50%;
+            width: 90px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+            background: var(--brand-red);
+            color: white;
+            border-color: var(--brand-red);
+        }
+
+        /* Gallery Section Styles */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+            aspect-ratio: 4/3;
+            box-shadow: 0 4px 15px var(--shadow-color);
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(26, 39, 53, 0.8), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+        }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+        /* Blog Section Styles */
+        .blog-card {
+            background: var(--bg-white);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 4px 15px var(--shadow-color);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px var(--shadow-color);
+        }
+        .blog-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+        }
+        .blog-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .blog-card:hover .blog-img-wrapper img {
+            transform: scale(1.05);
+        }
+        .blog-date {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--brand-red);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: bold;
+            z-index: 10;
+        }
+        
+        /* Testimonial Cards */
+        .testimonial-card {
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            transition: all 0.3s ease;
+            height: 100%;
+            position: relative;
+            box-shadow: 0 4px 15px var(--shadow-color);
+        }
+        
+        .testimonial-card:hover { transform: translateY(-5px); box-shadow: 0 15px 35px var(--shadow-color); }
+        
+        .star-rating { color: #FBBF24; font-size: 1.2rem; margin-bottom: 1.5rem; display: flex; justify-content: center; }
+        
+        /* Contact Form */
+        .contact-form-input {
+            background: var(--bg-white);
+            border: 1px solid var(--border-light);
+            color: var(--text-main);
+            transition: all 0.3s ease;
+        }
+        .contact-form-input:focus {
+            border-color: var(--brand-red);
+            box-shadow: 0 0 0 3px rgba(126, 21, 24, 0.1);
+            outline: none;
+        }
+        
+        .contact-box {
+            background: var(--brand-navy);
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 15px 40px var(--shadow-color);
+            color: white;
+        }
+        
+        /* Footer */
+        .footer-dark { background: var(--brand-navy); color: white; border-top: 5px solid var(--brand-red); }
+        
+        /* Typography Colors & Utilities */
+        .text-brand-navy { color: var(--brand-navy); }
+        .text-brand-red { color: var(--brand-red); }
+        .section-white { background-color: var(--bg-white); }
+        .section-offwhite { background-color: var(--bg-offwhite); }
+        
+        .divider {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--text-muted);
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        .divider::before, .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid var(--border-light);
+        }
+        .divider::before { margin-left: 1em; }
+        .divider::after { margin-right: 1em; }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 2.5rem;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .cursor-dot, .cursor-outline { display: none; }
+            body { cursor: auto; }
+            .social-float { left: 15px; bottom: 15px; }
+            .social-float a { width: 45px; height: 45px; font-size: 1rem; }
+            .portfolio-grid { grid-template-columns: 1fr; }
+            .hero-section { padding: 100px 0 80px; }
+            h1 { font-size: 2.5rem !important; line-height: 1.3 !important; }
+        }
+        
+        a, button { cursor: pointer !important; }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <div class="loading-bar" id="loadingBar" style="position:fixed; top:0; left:0; height:3px; background: var(--brand-red); width:0%; z-index:9999; transition: width 0.4s ease;"></div>
+
+    <!-- Social Media Float Buttons -->
+    <div class="social-float">
+        <a href="https://wa.me/9625511577" target="_blank" title="WhatsApp" class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.facebook.com/share/1FDiU2CGnC/?mibextid=wwXIfr" target="_blank" title="Facebook">
+            <i data-feather="facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/hel37110?igsh=ZzFtc3o1NmRjcjFy" target="_blank" title="Instagram">
+            <i data-feather="instagram"></i>
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky-nav py-4" id="stickyNav">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="logo">
+                <a href="#home" class="flex items-center">
+                    <span class="elegant-font text-brand-navy text-2xl md:text-3xl font-black tracking-tight">هـ<span class="text-brand-red">ـيلموند</span></span>
+                </a>
+            </div>
+            <!-- تم تعديل space-x إلى gap-6 و lg:gap-8 لحل مشكلة التصاق الكلمات -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+                <a href="#home" class="nav-link transition">الرئيسية</a>
+                <a href="#about" class="nav-link transition">من نحن</a>
+                <a href="#services" class="nav-link transition">خدماتنا</a>
+                <a href="#portfolio" class="nav-link transition">المنتجات</a>
+                <a href="#gallery" class="nav-link transition">معرض الصور</a>
+                <a href="#blog" class="nav-link transition">المدونة</a>
+                <a href="#contact" class="nav-link transition">اتصل بنا</a>
+            </nav>
+            <button class="md:hidden text-brand-navy hover:text-brand-red transition" id="mobileMenuButton">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu fixed inset-0 z-50 flex flex-col items-center justify-center hidden bg-white" id="mobileMenu">
+        <button class="absolute top-6 left-6 p-2 text-brand-navy hover:text-brand-red" id="closeMobileMenu">
+            <i data-feather="x"></i>
+        </button>
+        <nav class="flex flex-col items-center space-y-6">
+            <a href="#home" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">الرئيسية</a>
+            <a href="#about" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">من نحن</a>
+            <a href="#services" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">خدماتنا</a>
+            <a href="#portfolio" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">المنتجات</a>
+            <a href="#gallery" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">معرض الصور</a>
+            <a href="#blog" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">المدونة</a>
+            <a href="#contact" class="text-xl font-bold text-brand-navy hover:text-brand-red transition">اتصل بنا</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="floating-shape" style="width: 300px; height: 300px; background: var(--bg-gray); top: -5%; right: -5%; position: absolute; border-radius: 50%; opacity: 0.5; z-index: 0;"></div>
+        <div class="floating-shape" style="width: 200px; height: 200px; border: 1px solid var(--border-light); bottom: 10%; left: 5%; position: absolute; border-radius: 50%; opacity: 0.8; z-index: 0;"></div>
+        
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div class="divider mb-8 mx-auto max-w-sm text-sm" data-aos="fade-up">الفخامة، الجودة، والراحة الهادئة</div>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 elegant-font text-brand-navy" data-aos="fade-up" data-aos-delay="100">هيلموند للفرشات الطبية</h1>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-12 text-text-muted leading-relaxed" data-aos="fade-up" data-aos-delay="200">الوجهة الأولى لأجود أنواع الفرشات الطبية والفندقية. نصمم راحتك بعناية فائقة لضمان نوم صحي، مريح، ويليق بفخامة منزلك.</p>
+            <div data-aos="fade-up" data-aos-delay="300">
+                <a href="#portfolio" class="cta-button py-4 px-10 rounded-full inline-block transition text-lg shadow-lg">تصفح منتجاتنا المميزة</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 section-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4 elegant-font" data-aos="fade-up">عن هيلموند</h2>
+                <p class="text-text-muted max-w-2xl mx-auto text-lg" data-aos="fade-up" data-aos-delay="100">خبراء في صناعة وتوريد حلول النوم المتكاملة التي تدعم صحتك وراحتك</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h3 class="text-3xl font-bold text-brand-navy mb-6 elegant-font">فلسفتنا في صناعة الراحة</h3>
+                    <p class="text-text-muted mb-6 leading-relaxed text-lg">تأسست "هيلموند للفرشات الطبية" برؤية واضحة تتمثل في الارتقاء بجودة النوم وتقديم منتجات تجمع بين الفخامة الفندقية والأسس الطبية السليمة. نحن نؤمن بأن النوم العميق ليس رفاهية، بل هو الأساس لحياة صحية ونشطة.</p>
+                    <p class="text-text-muted mb-10 leading-relaxed text-lg">ننتقي بعناية فائقة أفضل الخامات العالمية، بدءاً من النوابض الفولاذية عالية التحمل، وصولاً إلى طبقات الميموري فوم المبتكرة والأقمشة القطنية المعالجة، لضمان متانة المنتج ونعومته في تصميم عصري هادئ وبسيط.</p>
+                    <div class="flex space-x-8 space-x-reverse">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-bg-offwhite border border-border-light flex items-center justify-center ml-4 text-brand-red">
+                                <i class="fas fa-medal text-xl"></i>
+                            </div>
+                            <span class="text-brand-navy font-bold text-lg">جودة طبية</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-bg-offwhite border border-border-light flex items-center justify-center ml-4 text-brand-red">
+                                <i class="fas fa-truck text-xl"></i>
+                            </div>
+                            <span class="text-brand-navy font-bold text-lg">خدمة راقية</span>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="relative">
+                    <div class="rounded-3xl overflow-hidden bg-bg-offwhite border border-border-light p-12 text-center flex flex-col justify-center h-full relative z-10 shadow-xl shadow-gray-100">
+                        <i class="fas fa-bed text-7xl text-brand-red mb-8"></i>
+                        <h4 class="text-3xl font-bold text-brand-navy mb-4 elegant-font">نصنع راحتك بحب ودقة</h4>
+                        <p class="text-text-muted text-lg leading-relaxed">دمج التكنولوجيا الطبية مع رفاهية الفنادق لنقدم لك جودة نوم استثنائية، بتصميم خالي من التعقيد.</p>
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 rounded-full bg-brand-red opacity-5 z-0"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 section-offwhite">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4 elegant-font" data-aos="fade-up">خدماتنا المميزة</h2>
+                <p class="text-text-muted max-w-2xl mx-auto text-lg" data-aos="fade-up" data-aos-delay="100">تشكيلة متكاملة من منتجات الراحة والنوم التي تناسب أرقى الأذواق</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card p-10" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-bed text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-navy mb-4 text-center elegant-font">فرشات طبية وفندقية</h3>
+                    <p class="text-text-muted text-center leading-relaxed text-lg">مجموعة واسعة من الفرشات المريحة التي تتناسب مع احتياجات جسمك وتمنحك دعماً مثالياً للعمود الفقري، لتجربة نوم فندقية.</p>
+                </div>
+                
+                <div class="service-card p-10" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-couch text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-navy mb-4 text-center elegant-font">قواعد الأسرة (البوكس)</h3>
+                    <p class="text-text-muted text-center leading-relaxed text-lg">تفصيل وتجهيز قواعد الأسرة الخشبية المتينة واللوح الرأسي بأحدث التصاميم البسيطة والأقمشة الفاخرة التي تعكس الهدوء.</p>
+                </div>
+                
+                <div class="service-card p-10" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-check-circle text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-navy mb-4 text-center elegant-font">مستلزمات النوم المتكاملة</h3>
+                    <p class="text-text-muted text-center leading-relaxed text-lg">نوفر المخدات الطبية، لبادات الفرشات، والأغطية العازلة لحماية الفرشات لضمان بيئة نوم صحية، نظيفة، ومريحة تماماً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Detailed Product Categories) -->
+    <section id="portfolio" class="py-24 section-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-bold text-brand-navy mb-6 elegant-font" data-aos="fade-up">دليل منتجات هيلموند</h2>
+                <p class="text-text-muted max-w-3xl mx-auto text-xl leading-relaxed" data-aos="fade-up" data-aos-delay="100">تعرف بالتفصيل على تشكيلتنا الواسعة من الفرشات والمستلزمات المصممة بعناية فائقة، خالية من التعقيد لتلبي أعلى معايير الراحة.</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Card 1: Mattresses -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-card-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-brand-navy mb-5 elegant-font">فرشات طبية وفندقية</h3>
+                    <p class="text-text-muted leading-relaxed text-lg mb-4 flex-grow">
+                        تمثل فرشات هيلموند قمة التطور في عالم الراحة الهادئة. صُممت هذه الفرشات بدقة هندسية عالية لتوفر الدعم المثالي للعمود الفقري وتخفف من نقاط الضغط على المفاصل. تتكون من طبقات متعددة ومدروسة تشمل الإسفنج الرغوي عالي الكثافة وتقنية (الميموري فوم) التي تتفاعل مع حرارة الجسم لتأخذ شكل الانحناءات الطبيعية. بالإضافة إلى نظام النوابض الجيبية المغلفة بشكل منفصل (Pocket Springs) والذي يضمن عزل الحركة تماماً. غلاف الفرشة الخارجي مصنوع من أجود الأقمشة القطنية الفاخرة السادة، المعالجة ضد البكتيريا.
+                    </p>
+                </div>
+                
+                <!-- Card 2: Toppers -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-card-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-brand-navy mb-5 elegant-font">لبادات الفرشات (توبر)</h3>
+                    <p class="text-text-muted leading-relaxed text-lg mb-4 flex-grow">
+                        تعتبر لبادات هيلموند (التوبر) الإضافة السحرية التي تحول سريرك العادي إلى واحة من النعومة الفندقية الفائقة. تم ابتكار هذه الطبقة لتوضع فوق الفرشة الأساسية، وتعمل على تعزيز مستوى الراحة وتعديل قساوة الفرشة دون الحاجة لاستبدالها بالكامل. تتوفر لباداتنا بخيارات متنوعة تلبي كافة الأذواق، بدءاً من حشوات المايكروفايبر الممتازة التي تحاكي نعومة الريش الطبيعي وتعطي إحساساً بالنوم على الغيوم، وصولاً إلى طبقات الميموري فوم المبردة التي تدعم الجسم وتقلل من التعرق الليلي.
+                    </p>
+                </div>
+                
+                <!-- Card 3: Pillows -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-card-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-brand-navy mb-5 elegant-font">مخدات طبية وفندقية</h3>
+                    <p class="text-text-muted leading-relaxed text-lg mb-4 flex-grow">
+                        لأن استقامة الرقبة هي أساس النوم السليم، تقدم لك هيلموند تشكيلة استثنائية ومدروسة من المخدات الطبية والفندقية. المخدات الطبية لدينا مصنوعة من أجود أنواع الميموري فوم الطبي، وتم تصميمها بانحناءات دقيقة لملء الفراغ بين الرأس والكتفين. أما المخدات الفندقية، فهي محشوة بألياف المايكروفايبر الدقيقة وعالية الجودة التي تمنحك إحساساً بالغوص في سحابة من النعومة الفاخرة، مع الحفاظ على الشكل والدعم اللازمين لضمان نوم هادئ.
+                    </p>
+                </div>
+                
+                <!-- Card 4: Accessories and Bases -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-brand-navy mb-5 elegant-font">مستلزمات وقواعد الأسرة</h3>
+                    <p class="text-text-muted leading-relaxed text-lg mb-4 flex-grow">
+                        كل ما يكمل غرفة نومك في مكان واحد وبأبسط التصاميم. نقدم قواعد أسرة (بوكس) مصنعة من أجود أنواع الأخشاب المتينة، ومغلفة بأقمشة فاخرة راقية هادئة الألوان. ولحماية استثمارك في فرشتك، نوفر عوازل وأغطية حماية متطورة مقاومة للماء والسوائل بنسبة 100%، وتسمح في الوقت ذاته بمرور الهواء بفضل مساماتها الدقيقة، مما يمنع تكون البكتيريا وحشرات الفراش.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16" data-aos="fade-up">
+                <a href="#contact" class="cta-button py-4 px-12 rounded-full inline-block transition text-xl">تواصل معنا لطلب مقاسك الخاص</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 section-offwhite border-t border-border-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4 elegant-font" data-aos="fade-up">معرض الصور</h2>
+                <p class="text-text-muted max-w-2xl mx-auto text-lg" data-aos="fade-up" data-aos-delay="100">تصفح عن قرب جودة منتجاتنا وتفاصيل الفخامة التي ندمجها في كل زاوية</p>
+            </div>
+            
+            <!-- CSS Grid for perfect arrangement on all screens -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Image 1 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="50">
+                    <img src="https://i.postimg.cc/SxSWb6Dp/3dc32863-b888-4123-9012-230aeae1aa60.jpg" alt="فرشة طبية فندقية عالية الجودة من هيلموند" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">فخامة فندقية</span>
+                    </div>
+                </div>
+                <!-- Image 2 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://i.postimg.cc/9fST9v2b/4e4b4479-12a7-4dc8-8556-2d99d1423c73.jpg" alt="تصميم مرتبة سرير حديثة مريحة للظهر" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">تصميم عصري متين</span>
+                    </div>
+                </div>
+                <!-- Image 3 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="150">
+                    <img src="https://i.postimg.cc/65wZCVss/6b3c933c-4e7b-40ba-b1ae-c6294b49e101.jpg" alt="تفاصيل نسيج الفرشة الطبية الممتازة" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">أقمشة فاخرة ومعالجة</span>
+                    </div>
+                </div>
+                <!-- Image 4 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://i.postimg.cc/cHwKnCXH/862a7e48-e4b9-49ec-bf3d-3d0c2c013fd5.jpg" alt="فرشات هيلموند الجودة والراحة" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">دعم متكامل للجسم</span>
+                    </div>
+                </div>
+                <!-- Image 5 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="https://i.postimg.cc/HL7nqjGq/484910fb-ae01-46b5-ae35-5475a35bdbef.jpg" alt="نوابض مغلفة منفصلة للفرشات" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">ثبات وعزل للحركة</span>
+                    </div>
+                </div>
+                <!-- Image 6 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://i.postimg.cc/tCCTXBQD/b331dcd0-45d0-4dad-a029-725592bd6b05.jpg" alt="بوكس سرير وقاعدة خشبية متينة" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">قواعد أسرة أنيقة</span>
+                    </div>
+                </div>
+                <!-- Image 7 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="350">
+                    <img src="https://i.postimg.cc/JhJ7TgZs/c12344b3-0ec8-46fc-ba87-187c92642ba5.jpg" alt="مخدات طبية وفندقية ميموري فوم" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">راحة استثنائية للرقبة</span>
+                    </div>
+                </div>
+                <!-- Image 8 -->
+                <div class="gallery-item group" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://i.postimg.cc/pr0Phtb6/e9b284ae-d6bf-4788-b5b2-fff08d99f143.jpg" alt="طقم سرير متكامل من هيلموند" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-bold text-lg">نوم عميق بلا انقطاع</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-24 section-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4 elegant-font" data-aos="fade-up">مدونة هيلموند الصحية</h2>
+                <p class="text-text-muted max-w-2xl mx-auto text-lg" data-aos="fade-up" data-aos-delay="100">دليلك الشامل لنوم صحي، نصائح طبية، وكيفية اختيار الأنسب لراحتك (مقالات معتمدة طبياً وعملياً)</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <!-- تم إضافة الروابط للصورة -->
+                    <div class="blog-img-wrapper">
+                        <div class="blog-date">12 مايو 2026</div>
+                        <a href="article.html">
+                            <img src="https://i.postimg.cc/65wZCVss/6b3c933c-4e7b-40ba-b1ae-c6294b49e101.jpg" alt="كيف تختار الفرشة الطبية لعلاج آلام الظهر" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <!-- تم إضافة الروابط للعنوان -->
+                        <a href="article.html">
+                            <h3 class="text-2xl font-bold text-brand-navy mb-4 elegant-font hover:text-brand-red transition">كيف تختار الفرشة الطبية المناسبة لتخفيف آلام الظهر؟</h3>
+                        </a>
+                        <p class="text-text-muted mb-6 flex-grow leading-relaxed">يعاني نسبة كبيرة من الأشخاص من أوجاع الظهر السفلية والسبب غالباً يعود إلى النوم على مراتب قديمة أو غير مناسبة لوزن وطبيعة الجسم. في هذا المقال نشرح لك أهمية النوابض المنفصلة (Pocket Springs)...</p>
+                        <!-- تم تعديل الرابط لفتح صفحة المقالة -->
+                        <a href="article.html" class="text-brand-red font-bold flex items-center hover:text-brand-navy transition group">
+                            اقرأ المزيد <i data-feather="arrow-left" class="ml-2 w-4 h-4 group-hover:-translate-x-2 transition"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-img-wrapper">
+                        <div class="blog-date">05 مايو 2026</div>
+                        <a href="article.html">
+                            <img src="https://i.postimg.cc/JhJ7TgZs/c12344b3-0ec8-46fc-ba87-187c92642ba5.jpg" alt="فوائد الميموري فوم للمخدات والفرشات" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <a href="article.html">
+                            <h3 class="text-2xl font-bold text-brand-navy mb-4 elegant-font hover:text-brand-red transition">لماذا يعتبر "الميموري فوم" ثورة في عالم النوم الطبي؟</h3>
+                        </a>
+                        <p class="text-text-muted mb-6 flex-grow leading-relaxed">الميموري فوم (Memory Foam) أو الإسفنج الذكي المتكيف، صُمم في البداية من قبل وكالة ناسا لامتصاص الصدمات، واليوم هو المادة الأفضل عالمياً في صناعة المراتب والمخدات. اكتشف كيف يتشكل هذا الإسفنج مع حرارة وانحناءات جسمك...</p>
+                        <a href="article.html" class="text-brand-red font-bold flex items-center hover:text-brand-navy transition group">
+                            اقرأ المزيد <i data-feather="arrow-left" class="ml-2 w-4 h-4 group-hover:-translate-x-2 transition"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="blog-img-wrapper">
+                        <div class="blog-date">28 أبريل 2026</div>
+                        <a href="article.html">
+                            <img src="https://i.postimg.cc/9fST9v2b/4e4b4479-12a7-4dc8-8556-2d99d1423c73.jpg" alt="أهمية لباد الفرشة توبر لحماية المرتبة" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <a href="article.html">
+                            <h3 class="text-2xl font-bold text-brand-navy mb-4 elegant-font hover:text-brand-red transition">لباد الفرشة (التوبر): متى تحتاجه وكيف يطيل عمر فرشتك؟</h3>
+                        </a>
+                        <p class="text-text-muted mb-6 flex-grow leading-relaxed">العديد من الناس يعتقدون أن لباد السرير هو للرفاهية فقط! الحقيقة أن "التوبر" يعتبر طبقة حماية أساسية لفرشتك الأصلية، ويمنحك فرصة لتغيير قساوة فرشتك الحالية دون تحمل تكلفة شراء مرتبة جديدة...</p>
+                        <a href="article.html" class="text-brand-red font-bold flex items-center hover:text-brand-navy transition group">
+                            اقرأ المزيد <i data-feather="arrow-left" class="ml-2 w-4 h-4 group-hover:-translate-x-2 transition"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center mt-12">
+                <a href="article.html" class="inline-block border-2 border-brand-red text-brand-red hover:bg-brand-red hover:text-white font-bold py-3 px-8 rounded-full transition duration-300">تصفح جميع المقالات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 section-offwhite border-t border-border-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4 elegant-font" data-aos="fade-up">آراء عملائنا</h2>
+                <p class="text-text-muted max-w-2xl mx-auto text-lg" data-aos="fade-up" data-aos-delay="100">نفخر بثقة عملائنا بمنتجات هيلموند الفاخرة</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card" data-aos="fade-up">
+                    <i class="fas fa-quote-right absolute top-6 right-8 text-5xl text-gray-200"></i>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-text-main font-medium mb-6 text-lg leading-relaxed relative z-10">"أخذت من عندهم فرشة طبية وكانت ممتازة جداً، أوجاع الظهر اختفت وتعاملم راقي والتوصيل على الموعد. جودة تضاهي الماركات العالمية، أنصح الجميع بهيلموند."</p>
+                    <h4 class="font-bold text-brand-red text-lg">أحمد السيد</h4>
+                </div>
+                
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-quote-right absolute top-6 right-8 text-5xl text-gray-200"></i>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-text-main font-medium mb-6 text-lg leading-relaxed relative z-10">"فصلت عندهم بوكس سرير مع فرشة ميموري فوم وتوبر، الشغل نظيف جداً والخامات المستخدمة مبين عليها الفخامة والمخدات الطبية جداً مريحة للرقبة."</p>
+                    <h4 class="font-bold text-brand-red text-lg">نورة العتيبي</h4>
+                </div>
+                
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-quote-right absolute top-6 right-8 text-5xl text-gray-200"></i>
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-text-main font-medium mb-6 text-lg leading-relaxed relative z-10">"أسعارهم جداً منافسة مقارنة بالجودة العالية اللي بيقدموها. الفرشة الفندقية عندهم بتعطيك شعور الفنادق الفخمة بالبيت، تجربة نوم لا توصف."</p>
+                    <h4 class="font-bold text-brand-red text-lg">خالد المنصور</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 section-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4 elegant-font" data-aos="fade-up">تواصل معنا</h2>
+                <p class="text-text-muted max-w-2xl mx-auto text-lg" data-aos="fade-up" data-aos-delay="100">فريق هيلموند مستعد دائماً للرد على استفساراتكم وتلبية طلباتكم الخاصة</p>
+            </div>
+            
+            <div class="max-w-6xl mx-auto rounded-3xl shadow-2xl overflow-hidden border border-border-light bg-white" data-aos="fade-up">
+                <div class="md:flex">
+                    <div class="md:w-3/5 p-10 md:p-14">
+                        <h3 class="text-2xl font-bold text-brand-navy mb-8 elegant-font">أرسل لنا استفسارك</h3>
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-bold text-text-main mb-2">الاسم الكريم</label>
+                                    <input type="text" id="name" class="contact-form-input w-full px-5 py-4 rounded-xl text-lg bg-bg-gray" placeholder="اكتب اسمك هنا">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-bold text-text-main mb-2">رقم الهاتف للتواصل</label>
+                                    <input type="tel" id="phone" class="contact-form-input w-full px-5 py-4 rounded-xl text-lg bg-bg-gray" placeholder="رقم هاتفك" required>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="service" class="block text-sm font-bold text-text-main mb-2">المنتج المطلوب</label>
+                                <select id="service" class="contact-form-input w-full px-5 py-4 rounded-xl text-lg bg-bg-gray">
+                                    <option value="">اختر المنتج الذي تبحث عنه</option>
+                                    <option value="medical">فرشات طبية أو فندقية</option>
+                                    <option value="topper">لبادات فرشات (توبر)</option>
+                                    <option value="hotel">مخدات طبية/فندقية</option>
+                                    <option value="box">قاعدة سرير (بوكس) ومستلزمات</option>
+                                    <option value="other">تفصيل مقاسات خاصة</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-bold text-text-main mb-2">رسالتك أو المقاس المطلوب</label>
+                                <textarea id="message" rows="5" class="contact-form-input w-full px-5 py-4 rounded-xl text-lg bg-bg-gray" placeholder="تفضل بكتابة استفسارك أو المقاس المطلوب (مثال: فرشة طبية مقاس 200x180)..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="cta-button w-full py-4 px-6 rounded-xl transition text-xl mt-4">إرسال الطلب الآن</button>
+                        </form>
+                    </div>
+                    
+                    <div class="md:w-2/5 contact-box flex flex-col justify-center p-10 md:p-14">
+                        <div class="mb-10">
+                            <h3 class="text-3xl font-bold mb-8 elegant-font text-white">معلومات الاتصال</h3>
+                            <div class="flex items-center mb-8 text-white/90">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center ml-4">
+                                    <i data-feather="phone" class="text-white"></i>
+                                </div>
+                                <span dir="ltr" class="text-xl font-bold tracking-wider">05511577</span>
+                            </div>
+                            <div class="flex items-center mb-8 text-white/90">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center ml-4">
+                                    <i class="fab fa-whatsapp text-white text-2xl"></i>
+                                </div>
+                                <span dir="ltr" class="text-xl font-bold tracking-wider">+962 5511577</span>
+                            </div>
+                            <div class="flex items-center text-white/90">
+                                <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center ml-4">
+                                    <i data-feather="map-pin" class="text-white"></i>
+                                </div>
+                                <span class="text-xl">عمان، الأردن</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-xl font-bold mb-6 elegant-font text-white/80">تابعنا على المنصات</h3>
+                            <div class="flex space-x-4 space-x-reverse">
+                                <a href="https://www.facebook.com/share/1FDiU2CGnC/?mibextid=wwXIfr" target="_blank" class="w-12 h-12 rounded-full bg-white text-brand-navy hover:bg-brand-red hover:text-white transition-all duration-300 flex items-center justify-center">
+                                    <i data-feather="facebook"></i>
+                                </a>
+                                <a href="https://www.instagram.com/hel37110?igsh=ZzFtc3o1NmRjcjFy" target="_blank" class="w-12 h-12 rounded-full bg-white text-brand-navy hover:bg-brand-red hover:text-white transition-all duration-300 flex items-center justify-center">
+                                    <i data-feather="instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-dark py-16">
+        <div class="container mx-auto px-4">
+            <div class="md:flex md:justify-between md:items-center">
+                <div class="mb-10 md:mb-0 text-center md:text-right">
+                    <a href="#home" class="text-4xl font-black elegant-font tracking-wide text-white">هـ<span class="text-brand-red">ـيلموند</span></a>
+                    <p class="mt-4 text-white/60 text-lg">© 2026 جميع الحقوق محفوظة لشركة هيلموند للفرشات الطبية</p>
+                </div>
+                
+                <div class="mb-10 md:mb-0 text-center md:text-right">
+                    <h3 class="text-xl font-bold mb-6 text-white elegant-font">روابط سريعة</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-white/70 hover:text-white transition text-lg">الرئيسية</a></li>
+                        <li><a href="#portfolio" class="text-white/70 hover:text-white transition text-lg">المنتجات</a></li>
+                        <li><a href="#gallery" class="text-white/70 hover:text-white transition text-lg">معرض الصور</a></li>
+                        <li><a href="#blog" class="text-white/70 hover:text-white transition text-lg">المدونة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <h3 class="text-xl font-bold mb-6 text-white elegant-font">النشرة البريدية</h3>
+                    <p class="text-white/70 mb-4 text-lg">انضم إلينا لتحصل على أحدث العروض والخصومات الفاخرة</p>
+                    <form class="flex max-w-md mx-auto md:mx-0 shadow-lg">
+                        <input type="email" placeholder="أدخل بريدك الإلكتروني" class="px-5 py-4 rounded-r-xl focus:outline-none text-brand-navy w-full text-lg border-none">
+                        <button type="submit" class="cta-button px-8 py-4 rounded-l-xl transition text-lg font-bold">اشترك</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-8 left-8 p-4 rounded-full shadow-2xl opacity-0 invisible transition-all duration-300 z-50 bg-brand-navy hover:bg-brand-red text-white">
+        <i data-feather="arrow-up"></i>
+    </button>
+
+    <script>
+        // Initialize AOS
+        AOS.init({ duration: 800, easing: 'ease-in-out', once: true });
+        
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Loading animation
+        window.addEventListener('load', () => {
+            const loadingBar = document.getElementById('loadingBar');
+            loadingBar.style.width = '100%';
+            setTimeout(() => { loadingBar.style.opacity = '0'; }, 800);
+        });
+        
+        // Scroll functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        const stickyNav = document.getElementById('stickyNav');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.remove('opacity-0', 'invisible');
+                scrollToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                scrollToTopBtn.classList.remove('opacity-100', 'visible');
+                scrollToTopBtn.classList.add('opacity-0', 'invisible');
+            }
+            if (window.pageYOffset > 50) {
+                stickyNav.classList.add('scrolled');
+            } else {
+                stickyNav.classList.remove('scrolled');
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Mobile menu
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.remove('hidden');
+                setTimeout(() => { mobileMenu.classList.add('active'); }, 10);
+            });
+        }
+        
+        if (closeMobileMenu) {
+            closeMobileMenu.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                setTimeout(() => { mobileMenu.classList.add('hidden'); }, 400);
+            });
+        }
+        // إغلاق القائمة عند النقر على أي رابط في الجوال
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                setTimeout(() => { mobileMenu.classList.add('hidden'); }, 400);
+            });
+        });
+        
+        // Form simulation
+        const contactForm = document.querySelector('#contact form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const btn = contactForm.querySelector('button[type="submit"]');
+                const originalText = btn.textContent;
+                btn.textContent = 'جاري الإرسال...';
+                btn.disabled = true;
+                setTimeout(() => {
+                    alert('تم إرسال طلبك بنجاح! سيتواصل معك فريق هيلموند قريباً.');
+                    contactForm.reset();
+                    btn.textContent = originalText;
+                    btn.disabled = false;
+                }, 1500);
+            });
+        }
+        
+        // Custom Cursor
+        const cursorDot = document.getElementById('cursor-dot');
+        const cursorOutline = document.getElementById('cursor-outline');
+        
+        document.addEventListener('mousemove', (e) => {
+            if (cursorDot && cursorOutline) {
+                cursorDot.style.left = e.clientX + 'px';
+                cursorDot.style.top = e.clientY + 'px';
+                cursorOutline.style.left = e.clientX + 'px';
+                cursorOutline.style.top = e.clientY + 'px';
+            }
+        });
+        
+        document.querySelectorAll('a, button, select, input, textarea, .service-card, .product-card, .gallery-item, .blog-card').forEach(el => {
+            el.addEventListener('mouseover', () => cursorOutline?.classList.add('hover'));
+            el.addEventListener('mouseout', () => cursorOutline?.classList.remove('hover'));
+        });
+        
+        document.addEventListener('mousedown', () => {
+            cursorDot?.classList.add('click');
+            cursorOutline?.classList.add('click');
+        });
+        document.addEventListener('mouseup', () => {
+            cursorDot?.classList.remove('click');
+            cursorOutline?.classList.remove('click');
+        });
+    </script>
+</body>
+</html>
